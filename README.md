@@ -1,5 +1,7 @@
 # Rhinoceros 3D & Grasshopper MCP Bridge 🦏
 
+<img src="docs/logo.svg" alt="rhino-mcp logo" width="120">
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![Rhinoceros](https://img.shields.io/badge/Rhino-7%20%2F%208-red.svg)](https://www.rhino3d.com/)
